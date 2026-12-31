@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "tp017",
+            "request": "launch",
+            "type": "dart",
+            "deviceId": "chrome",
+            "toolArgs": ["--web-port", "10000"]
+        },
+        {
+            "name": "tp017 (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile",
+            "deviceId": "chrome",
+            "toolArgs": ["--web-port", "10000"]
+        },
+        {
+            "name": "tp017 (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release",
+            "deviceId": "chrome",
+            "toolArgs": ["--web-port", "10000"]
+        }
+    ]
+}
